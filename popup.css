@@ -1,0 +1,122 @@
+html {
+  width: 392px;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 360px;
+  margin: 16px;
+  padding: 22px;
+  border-radius: 22px;
+  background: #ffffff;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+h2 {
+  margin: 0;
+  font-weight: 500;
+  color: #444;
+}
+
+.score {
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 14px;
+}
+
+button {
+  margin-bottom: 14px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  border: none;
+  outline: none;
+  background: #eef1ff;
+  color: #555;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  background: #e2e7ff;
+  transform: translateY(-1px);
+}
+
+button.active {
+  background: #d6ddff;
+  color: #333;
+}
+
+canvas {
+  border-radius: 18px;
+  background: #f5f6fa;
+  transition: background 0.3s ease;
+}
+
+/* ================= CREDIT ================= */
+
+.credit {
+  margin-top: 18px;
+  font-size: 11px;
+  color: #b5b5b5;
+  letter-spacing: 0.6px;
+  opacity: 0.75;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  user-select: none;
+}
+
+.credit:hover {
+  opacity: 1;
+  transform: translateY(-1px);
+}
+
+/* ================= DARK MODE ================= */
+
+body.dark-mode {
+  background: #1e1e1e;
+}
+
+body.dark-mode .container {
+  background: #2a2a2a;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+body.dark-mode h2 {
+  color: #eee;
+}
+
+body.dark-mode .score {
+  color: #bbb;
+}
+
+body.dark-mode button {
+  background: #3a3a3a;
+  color: #ddd;
+}
+
+body.dark-mode button:hover {
+  background: #444;
+}
+
+body.dark-mode button.active {
+  background: #555;
+  color: #fff;
+}
+
+body.dark-mode canvas {
+  background: #1a1a1a;
+}
+
+body.dark-mode .credit {
+  color: #777;
+  opacity: 0.7;
+}

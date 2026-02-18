@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "StressBall - Anti Stress Game",
+  "version": "1.0",
+  "description": "Game bola interaktif untuk mengurangi stres.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "assets/icons/logo.png"
+  },
+  "icons": {
+    "128": "assets/icons/logo.png"
+  }
+}
